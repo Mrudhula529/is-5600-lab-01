@@ -9,7 +9,7 @@ body, section, header, div, p, h1, h2, h3, ul, li, figure, figcaption {
 body {
    font-family: 'Open Sans', sans-serif;
    box-sizing: border-box;
-   background-color: #F0F4F8;
+   background-color: #f1f0f8;
    font-weight: 300;
 }
 
@@ -21,7 +21,7 @@ body {
   margin: 0;
   font-family: "Open Sans", sans-serif;
   background-color: #f3f3f3;
-  color: #222;
+  color: #222222;
 }
 
 /* ================ Header / Hero Section ================ */
@@ -57,7 +57,7 @@ nav li {
 }
 
 nav a {
-  color: #51279b;
+  color: #279b65;
   text-decoration: none;
   padding: 6px 8px;
   font-weight: 600;
@@ -65,11 +65,11 @@ nav a {
 }
 
 nav a:visited {
-  color: #8662c7;
+  color: #62c782;
 }
 
 nav a:hover {
-  color: #8662c7;
+  color: #c76273;
   text-decoration: underline;
 }
 
@@ -80,7 +80,7 @@ nav a:active {
 /* ================ Hero Text ================ */
 header div {
   margin: 100px 0 0 80px;
-  color: white;
+  color: rgb(255, 255, 255);
   max-width: 700px;
 }
 
@@ -101,7 +101,7 @@ header p {
 
 /* ================ Hero Button ================ */
 header div a {
-  background-color: #51279b;
+  background-color: #9b272f;
   color: white;
   padding: 10px 20px;
   text-decoration: none;
@@ -111,7 +111,7 @@ header div a {
 }
 
 header div a:hover {
-  background-color: #8662c7;
+  background-color: #62c793;
 }
 
 /* ================ Cards Section ================ */
@@ -143,14 +143,14 @@ main {
 }
 
 .card h3 {
-  font-size: 14px;
+  font-size: 50px;
   margin: 0 0 8px 0;
-  color: #222;
+  color: #222222;
 }
 
 .card .description {
   font-size: 12px;
-  color: #555;
+  color: #555555;
   margin: 0 0 10px 0;
   line-height: 1.3;
 }
@@ -159,7 +159,7 @@ main {
 .social {
   margin-top: 1rem;
   font-size: 12px;
-  color: #666;
+  color: #666666;
 }
 
 .social span {
@@ -190,8 +190,8 @@ main::after {
   .card {
     width: calc(50% - 10px);
   }
-  header h2 { font-size: 36px; }
-  header p { font-size: 18px; }
+  header h2 { font-size: 65px; }
+  header p { font-size: 67px; }
 }
 
 @media (max-width: 600px) {
